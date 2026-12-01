@@ -51,7 +51,7 @@
 
 
 
-<p align = "right"><b><i>Last updated</i></b>: <!-- LAST_UPDATED -->Nov 30, 2026<!-- END_LAST_UPDATED --></p>
+<p align = "right"><b><i>Last updated</i></b>: <!-- LAST_UPDATED -->Dec 01, 2026<!-- END_LAST_UPDATED --></p>
 
 
 | ![space-1.jpg](https://github.com/Tanu-N-Prabhu/Python/blob/master/Img/logo.jpg) | 
@@ -787,11 +787,11 @@ A curated selection of tutorials, insights, and guides on programming, software 
 
 ## 🔥 Trending Tech Topics (Auto-updated daily)
 <!-- START_TRENDING -->
-- [🍲 Welcome to the OSS Potluck Party! 🎉](https://dev.to/necoz/welcome-to-the-oss-potluck-party-hcl)
-- [🐾 DEV Pet Corner #8: Show Us Your Pets!](https://dev.to/hemapriya_kanagala/dev-pet-corner-8-show-us-your-pets-2gf0)
-- [I built a 3D Formula-style racing game in the browser (with online multiplayer) and the bugs nearly broke me](https://dev.to/nandan_das_369/i-built-a-3d-formula-style-racing-game-in-the-browser-with-online-multiplayer-and-the-bugs-nearly-21c)
-- [A Minimal WebMCP Demo in Chrome: Typed, Tested Headless, and Driven by an Agent](https://dev.to/gde/a-minimal-webmcp-demo-in-chrome-typed-tested-headless-and-driven-by-an-agent-109e)
-- [No model grades the model. Then who grades the gate?](https://dev.to/nikolai_38/no-model-grades-the-model-then-who-grades-the-gate-i2c)
+- [🗓️ Monthly Dev Report: November 2026](https://dev.to/francistrdev/monthly-dev-report-november-2026-29ml)
+- [Placeholder não é instrução: uma lição de UX no meu MVP](https://dev.to/he4rt/placeholder-nao-e-instrucao-uma-licao-de-ux-no-meu-mvp-2203)
+- [2026 Developer Advent Calendars.](https://dev.to/jarvisscript/2026-developer-advent-calendars-djd)
+- [What to do when users create multiple accounts to abuse your AI](https://dev.to/hiper2d/what-to-do-when-users-create-multiple-accounts-to-abuse-your-ai-3mb2)
+- [What Does the MCP Apps 2.1 WebMCP Bridge Actually Expose?](https://dev.to/gde/what-does-the-mcp-apps-21-webmcp-bridge-actually-expose-5aaa)
 <!-- END_TRENDING -->
 
 ---
