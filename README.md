@@ -51,7 +51,7 @@
 
 
 
-<p align = "right"><b><i>Last updated</i></b>: <!-- LAST_UPDATED -->Dec 01, 2026<!-- END_LAST_UPDATED --></p>
+<p align = "right"><b><i>Last updated</i></b>: <!-- LAST_UPDATED -->Dec 02, 2026<!-- END_LAST_UPDATED --></p>
 
 
 | ![space-1.jpg](https://github.com/Tanu-N-Prabhu/Python/blob/master/Img/logo.jpg) | 
@@ -787,11 +787,11 @@ A curated selection of tutorials, insights, and guides on programming, software 
 
 ## 🔥 Trending Tech Topics (Auto-updated daily)
 <!-- START_TRENDING -->
-- [🗓️ Monthly Dev Report: November 2026](https://dev.to/francistrdev/monthly-dev-report-november-2026-29ml)
-- [Placeholder não é instrução: uma lição de UX no meu MVP](https://dev.to/he4rt/placeholder-nao-e-instrucao-uma-licao-de-ux-no-meu-mvp-2203)
-- [2026 Developer Advent Calendars.](https://dev.to/jarvisscript/2026-developer-advent-calendars-djd)
-- [What to do when users create multiple accounts to abuse your AI](https://dev.to/hiper2d/what-to-do-when-users-create-multiple-accounts-to-abuse-your-ai-3mb2)
-- [What Does the MCP Apps 2.1 WebMCP Bridge Actually Expose?](https://dev.to/gde/what-does-the-mcp-apps-21-webmcp-bridge-actually-expose-5aaa)
+- [is-kit Reached 200 Stars ⭐🎉 It's No Longer Just My Project!](https://dev.to/necoz/is-kit-reached-200-stars-its-no-longer-just-my-project-4l5f)
+- [Cloud SQL disaster recovery across regions: one approval, a fence, and what eight failovers taught us](https://dev.to/gde/cloud-sql-disaster-recovery-across-regions-one-approval-a-fence-and-what-eight-failovers-taught-222f)
+- [The TorchTPU Book: A Free Guide to PyTorch on Cloud TPU, With Numbers You Can Check](https://dev.to/gde/the-torchtpu-book-a-free-guide-to-pytorch-on-cloud-tpu-with-numbers-you-can-check-28cj)
+- [I Provisioned My Keycloak Infrastructure With Terraform. Here’s What I’d Automate](https://dev.to/hadil/i-provisioned-my-keycloak-infrastructure-with-terraform-heres-what-id-automate-57oa)
+- [Gemma 4 as an Agent on an 8 GB GPU: E2B, E4B or 12B?](https://dev.to/gde/gemma-4-as-an-agent-on-an-8-gb-gpu-e2b-e4b-or-12b-4l8)
 <!-- END_TRENDING -->
 
 ---
