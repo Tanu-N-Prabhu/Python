@@ -51,7 +51,7 @@
 
 
 
-<p align = "right"><b><i>Last updated</i></b>: <!-- LAST_UPDATED -->Dec 05, 2026<!-- END_LAST_UPDATED --></p>
+<p align = "right"><b><i>Last updated</i></b>: <!-- LAST_UPDATED -->Dec 06, 2026<!-- END_LAST_UPDATED --></p>
 
 
 | ![space-1.jpg](https://github.com/Tanu-N-Prabhu/Python/blob/master/Img/logo.jpg) | 
@@ -787,11 +787,11 @@ A curated selection of tutorials, insights, and guides on programming, software 
 
 ## 🔥 Trending Tech Topics (Auto-updated daily)
 <!-- START_TRENDING -->
-- [Her AI Studio's year-end fundraiser is live, and we'd love your help!](https://dev.to/heraistudio/her-ai-studios-year-end-fundraiser-is-live-and-wed-love-your-help-25ha)
-- [What was your win this week?](https://dev.to/devteam/what-was-your-win-this-week-2j2k)
-- [Congrats to November's MLH x DEV Writing Challenge Winner!](https://dev.to/devteam/congrats-to-novembers-mlh-x-dev-writing-challenge-winner-293e)
-- [Dev Opportunity Radar #28: $1M Equity-Free Startup Grants, OpenAI Foundation Fellowship, and Free Google Play x Unity Game Developer Program](https://dev.to/devengers/dev-opportunity-radar-28-1m-equity-free-startup-grants-openai-foundation-fellowship-and-free-3h3e)
-- [Has an AI Agent Ever Deleted Your Data? Tell Us What Happened](https://dev.to/codenewbie/has-an-ai-agent-ever-deleted-your-data-tell-us-what-happened-4j9a)
+- [I Built a Programming Language with Inline Assembly in 5 Hours (On a $150 Phone). Here’s How H-Code Works.](https://dev.to/hynaweb/i-built-a-programming-language-with-inline-assembly-in-5-hours-on-a-150-phone-heres-how-h-code-54i8)
+- [I Wanted to Build Something Using AI... So I Made a Ninja Game That Learns From You](https://dev.to/necoz/i-wanted-to-build-something-using-ai-so-i-made-a-ninja-game-that-learns-from-you-2dpn)
+- [Monuments of India, Part 5: 24 Courts and Colleges, an Anatomy View and Camera Angles for Every Monument](https://dev.to/amananandrai/monuments-of-india-part-5-24-courts-and-colleges-an-anatomy-view-and-camera-angles-for-every-i9c)
+- [Why Your AGENTS.md Rots: The 9.87% Reflex Ceiling, the D < N * C Law, and Keeping Agent Guardrails Fresh After Compaction](https://dev.to/gde/why-your-agentsmd-rots-the-987-reflex-ceiling-the-d-n-c-law-and-keeping-agent-guardrails-3dj4)
+- [Keep Concurrent AI Requests Separate in NestJS with AsyncLocalStorage](https://dev.to/gde/keep-concurrent-ai-requests-separate-in-nestjs-with-asynclocalstorage-39lj)
 <!-- END_TRENDING -->
 
 ---
