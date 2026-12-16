@@ -51,7 +51,7 @@
 
 
 
-<p align = "right"><b><i>Last updated</i></b>: <!-- LAST_UPDATED -->Dec 15, 2026<!-- END_LAST_UPDATED --></p>
+<p align = "right"><b><i>Last updated</i></b>: <!-- LAST_UPDATED -->Dec 16, 2026<!-- END_LAST_UPDATED --></p>
 
 
 | ![space-1.jpg](https://github.com/Tanu-N-Prabhu/Python/blob/master/Img/logo.jpg) | 
@@ -787,11 +787,11 @@ A curated selection of tutorials, insights, and guides on programming, software 
 
 ## 🔥 Trending Tech Topics (Auto-updated daily)
 <!-- START_TRENDING -->
-- [Nobody Talks About the Boring Parts of Being a Developer](https://dev.to/thethirdcup/nobody-talks-about-the-boring-parts-of-being-a-developer-fk3)
-- [Top 7 Featured DEV Posts of the Week](https://dev.to/devteam/top-7-featured-dev-posts-of-the-week-3d91)
 - [📚 Year-End Book Exchange: Share the Books You Love!](https://dev.to/hemapriya_kanagala/year-end-book-exchange-share-the-books-you-love-c4d)
-- [I Tested 40 Prompt Injection Attacks on My AWS AI SRE. 12 Worked. Then I Fixed It.](https://dev.to/aws-builders/i-tested-40-prompt-injection-attacks-on-my-aws-ai-sre-12-worked-then-i-fixed-it-1ojl)
+- [Top 7 Featured DEV Posts of the Week](https://dev.to/devteam/top-7-featured-dev-posts-of-the-week-3d91)
+- [The Third Cup Has a New Door: Now on GitHub ☕](https://dev.to/thethirdcup/the-third-cup-has-a-new-door-now-on-github-30he)
 - [I ask this question 1 year ago and still no one is able to answer it: "We Automated Writing Code. But WHO Is Going to Understand the System?"](https://dev.to/marcosomma/i-ask-this-question-1-year-ago-and-still-no-one-is-able-to-answer-it-we-automated-writing-code-4cgb)
+- [Will MCP Apps Kill the Web? Let's Find Out (Live Demo🚀)](https://dev.to/sylwia-lask/will-mcp-apps-kill-the-web-lets-find-out-live-demo-1dp2)
 <!-- END_TRENDING -->
 
 ---
